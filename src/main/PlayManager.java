@@ -1,5 +1,9 @@
 package main;
 
+import tetromino.Block;
+import tetromino.Tetromino;
+import tetromino.Tetromino_L1;
+
 import java.awt.*;
 
 public class PlayManager {
@@ -11,12 +15,22 @@ public class PlayManager {
     public static int top_y;
     public static int bottom_y;
 
+    Tetromino currentTetromino;
+    final int TETROMINO_START_X;
+    final int TETROMINO_START_Y;
+
     public PlayManager() {
 
         left_x = (GamePanel.WIDTH/2) - (WIDHT/2);
         right_x = left_x + WIDHT;
         top_y = 50;
         bottom_y = top_y + HEIGHT;
+
+        TETROMINO_START_X = left_x + (WIDHT/2) - Block.SIZE;
+        TETROMINO_START_Y = top_y + Block.SIZE;
+
+        currentTetromino = new Tetromino_L1();
+        currentTetromino.setXY(TETROMINO_START_X, TETROMINO_START_Y);
 
     }
 
