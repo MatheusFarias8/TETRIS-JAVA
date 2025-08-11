@@ -27,6 +27,17 @@ public class PlayManager {
 
     public void draw(Graphics2D graphics2D) {
 
+        graphics2D.setColor(Color.white);
+        graphics2D.setStroke(new BasicStroke(4f));
+        graphics2D.drawRect(left_x - 4, top_y - 4, WIDHT + 8, HEIGHT + 8);
+
+        int x = right_x + 100;
+        int y = bottom_y - 200;
+        graphics2D.drawRect(x, y, 200, 200);
+        graphics2D.setFont(new Font("Arial", Font.PLAIN, 30));
+        graphics2D.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
+        graphics2D.drawString("NEXT", x + 60, y + 60);
+
 
     }
 
